@@ -36,3 +36,4 @@ elif nota_elif <= 6:
     print("recuperacao")
 else:
     print("aprovado")
+
